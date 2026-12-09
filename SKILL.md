@@ -1,9 +1,9 @@
 ---
-name: fish-joint-aesthetics
-description: Fish Joint Aesthetics：Fish 的设计美学联合体（草案 v0.3）。做任何界面设计（官网、PC/C 端、App、大屏）时用来判断好看和不好看。由若干通用美学成员加上借用的外部 Skill 组成；只收 Fish 亲口确认过的规则。
+name: fish-aesthetics
+description: Fish’s Aesthetics（Fish 的美学）：Fish 的设计美学联合体（草案 v0.3）。做任何界面设计（官网、PC/C 端、App、大屏）时用来判断好看和不好看。由若干通用美学成员加上借用的外部 Skill 组成；只收 Fish 亲口确认过的规则。
 ---
 
-# Fish Joint Aesthetics（草案 v0.3 · 2026-12-08）
+# Fish’s Aesthetics（草案 v0.3 · 2026-12-08）
 
 **它是联合体，不是单体。**美学有专一的领域，就是 Fish 对好看和不好看的判断；但它不受限于某一个 Skill。
 每个成员只管一个维度。外部 Skill 可以作为「借用成员」接进来，只取验证有效的部分；冲突时以本联合体的 ✅ 规则为准。

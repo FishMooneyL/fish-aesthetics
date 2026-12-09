@@ -1,4 +1,4 @@
-# Fish Joint Aesthetics
+# Fish’s Aesthetics
 
 一套给 AI 用的**界面美学 Skill**：让 AI 做官网、PC 端、App、大屏界面时，按 Fish 的标准判断什么好看、什么不好看。
 
@@ -28,9 +28,9 @@ Claude Code 用户把仓库放进 skills 目录就行：
 
 ```bash
 # 全局可用
-git clone https://github.com/FishMooneyL/fish-joint-aesthetics.git ~/.claude/skills/fish-joint-aesthetics
+git clone https://github.com/FishMooneyL/fish-aesthetics.git ~/.claude/skills/fish-aesthetics
 # 或者只给某个项目用
-git clone https://github.com/FishMooneyL/fish-joint-aesthetics.git .claude/skills/fish-joint-aesthetics
+git clone https://github.com/FishMooneyL/fish-aesthetics.git .claude/skills/fish-aesthetics
 ```
 
 其它 AI 工具：把 `SKILL.md` 和 `members/` 一起作为上下文给它。
@@ -39,7 +39,7 @@ git clone https://github.com/FishMooneyL/fish-joint-aesthetics.git .claude/skill
 
 不用背规则，直接说要做什么，并点名用这个 Skill。例：
 
-> 用 fish-joint-aesthetics，给一家做冷链配送的澳洲公司做官网首页。先在 Figma 出三版首屏构图让我选。
+> 用 fish-aesthetics，给一家做冷链配送的澳洲公司做官网首页。先在 Figma 出三版首屏构图让我选。
 
 AI 会按 `SKILL.md` 里的使用顺序走：
 1. **先读总纲**，再按任务挑相关成员（图片、版式、颜色、质感、逻辑……）。

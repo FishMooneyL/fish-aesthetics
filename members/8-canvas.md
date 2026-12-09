@@ -1,6 +1,6 @@
 # 画布与协作
 
-> Fish Joint Aesthetics 成员 · ✅已确认 / 🧪待验证 / ❌被否
+> Fish’s Aesthetics 成员 · ✅已确认 / 🧪待验证 / ❌被否
 
 - ✅ 设计主稿直接在 Figma 画布上画，不先写 HTML 再截图；HTML 只用来验证动效（12-08）。
 - ✅ 画布上的说明一律用 Figma 原生注释（annotations），不在页面上写文字，免得被当成页面的一部分（11-12、12-08）。
